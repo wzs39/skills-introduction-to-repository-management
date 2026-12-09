@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @wzs39
+/src/backend/database.py      @wzs39
+/src/backend/routers/auth.py  @wzs39
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @wzs39
